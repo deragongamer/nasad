@@ -1,0 +1,6 @@
+{
+  "name": "Nasad | نسد",
+  "description": "Enterprise-grade multi-user Store Management, POS, Inventory and Accounting app (Offline First, RTL Persian)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
